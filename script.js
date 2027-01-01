@@ -97,7 +97,7 @@ button.addEventListener("click", function() {
         <button id="agreeBtn"> I agree to terms </button>
         <p id="signstatus"></p>
         <button id="letterBtn" style = "display:none">
-            Proceed to your letter
+            Neeeexxxxt!
         </button>
     `;
 
