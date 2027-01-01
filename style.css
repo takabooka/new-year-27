@@ -1,5 +1,5 @@
 body {
-    background-color: #101020;
+    background-color: #002d4e;
     color: white;
     font-family: Arial, sans-serif;
     text-align: center;
@@ -10,12 +10,12 @@ body {
 }
 
 h1 {
-    colour: #d8a5ff;
+    colour: #ffffff;
 }
 
 button {
-    background-color: #a66cff;
-    color: white;
+    background-color: #c93f57;
+    color: rgb(5, 0, 0);
     border: none;
     padding: 12px 25px;
     border-radius: 8px;
@@ -30,15 +30,15 @@ button {
 }
 
 button:hover {
-    background-color: aqua;
-    color: #101020;
+    background-color: #821b2d;
+    color: #fcfcff;
 }
 
 
 /* Clipboard */
 
 .clipboard {
-    background-color: #dfc39b;
+    background-color: #ba8c63;
     width: 340px;
     max-width: 90%;
     margin: 35px auto;
@@ -51,7 +51,7 @@ button:hover {
 /* Clipboard clip */
 
 .clip {
-    background-color: #aebbd2;
+    background-color: #909db5;
     width: 110px;
     height: 25px;
     border-radius: 10px;

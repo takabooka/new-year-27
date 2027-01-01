@@ -122,6 +122,7 @@ button.addEventListener("click", function() {
 
         container.innerHTML = `
             <h1> CONTRACT ACCEPTED </h1>
+            <p>Something here...</p>
             <p>⬇️⬇️⬇️⬇️⬇️⬇️⬇️ </p>
 
 
