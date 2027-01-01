@@ -157,6 +157,8 @@ button.addEventListener("click", function() {
             </div>
         `;
 
+        <p>May your 2027 be filled with joy</p>
+
         const openLetterBtn =
             document.getElementById("openLetterBtn");
 
