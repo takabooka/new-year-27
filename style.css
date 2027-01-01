@@ -229,3 +229,23 @@ button:hover {
     }
 }
 
+#mobileWarning {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    #mainContainer {
+        display: none;
+    }
+
+    #mobileWarning {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+}

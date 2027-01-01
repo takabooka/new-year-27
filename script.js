@@ -179,3 +179,9 @@ button.addEventListener("click", function() {
 });
 });
 
+<div id="mobileWarning">
+    <h1>Oops!</h1>
+    <p>This website is designed for laptops and desktops.</p>
+    <p>Please open it on a computer for the best experience!</p>
+    <p>💌 Happy New Year 2027!</p>
+</div>
