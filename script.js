@@ -154,10 +154,13 @@ button.addEventListener("click", function() {
                     Tirzah
                 </p>
 
+                <p class="ending">
+                    🎉 HAPPY 2027!!! 🎉
+                </p>
+
             </div>
         `;
 
-        <p> May your 2027 be filled with joy </p>
 
         const openLetterBtn =
             document.getElementById("openLetterBtn");
