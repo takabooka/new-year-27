@@ -1,0 +1,231 @@
+body {
+    background-color: #101020;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    margin-top: 150px;
+}
+
+h1 {
+    colour: #d8a5ff;
+}
+
+button {
+    background-color: #a66cff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+button {
+    margin : 10px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: aqua;
+    color: #101020;
+}
+
+
+/* Clipboard */
+
+.clipboard {
+    background-color: #dfc39b;
+    width: 340px;
+    max-width: 90%;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 25px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Clipboard clip */
+
+.clip {
+    background-color: #aebbd2;
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin: -35px auto 15px;
+    position: relative;
+}
+
+/* Paper */
+
+.paper {
+    background-color: #f0f1fa;
+    color: #35415c;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    position: relative;
+    min-height: 390px;
+    padding-bottom: 100px;
+}
+
+.paper h2 {
+    text-align: center;
+    color: #35415c;
+    font-size: 19px;
+}
+
+.paper h3 {
+    font-size: 15px;
+    color: #53617e;
+}
+
+.paper p {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.subtitle {
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 9px !important;
+}
+
+/* Wax seal */
+
+.seal {
+    width: 95px;
+    height: 95px;
+
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+
+    object-fit: contain;
+
+    opacity: 0;
+    transform: scale(1.5) rotate(-20deg);
+}
+
+.seal.sealed {
+    animation: stamp 0.7s ease-out forwards;
+}
+
+.seal-design {
+    color: #e9d29a;
+    font-size: 40px;
+    text-shadow: 1px 1px 2px #301018;
+    position: relative;
+}
+
+.seal-design span {
+    font-size: 12px;
+    position: absolute;
+}
+
+.seal-design span:first-child {
+    top: 0;
+    right: -12px;
+}
+
+.seal-design span:last-child {
+    bottom: 0;
+    left: -12px;
+}
+
+/* Stamping animation */
+
+.seal.sealed {
+    animation: stamp 0.7s ease-out forwards;
+}
+
+@keyframes stamp {
+    0% {
+        opacity: 0;
+        transform: scale(1.5) rotate(-20deg);
+    }
+
+    65% {
+        opacity: 1;
+        transform: scale(0.85) rotate(5deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(-5deg);
+    }
+}
+
+.paper {
+    min-height: 390px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.paper h3 {
+    margin-top: 25px;
+}
+
+.paper p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+.envelope {
+    display: block;
+    width: 180px;
+    max-width: 80%;
+    height: auto;    
+    margin: 40px auto;
+    cursor: pointer;
+    animation: float 2s ease-in-out infinite;
+}
+
+.letter-content {
+    display: none;
+    background-color: #fff5e9;
+    color: #51413b;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    line-height: 1.8;
+}
+
+
+
+.letter-content h2 {
+    color: #8d5a77;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+.letter-content.show {
+    display: block;
+    animation: revealLetter 1.2s ease forwards;
+}
+
+@keyframes revealLetter {
+    from {
+        opacity: 0;
+        transform: scaleY(0.85);
+        transform-origin: top;
+    }
+
+    to {
+        opacity: 1;
+        transform: scaleY(1);
+        transform-origin: top;
+    }
+}
+
