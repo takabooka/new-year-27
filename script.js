@@ -122,11 +122,8 @@ button.addEventListener("click", function() {
 
         container.innerHTML = `
             <h1> CONTRACT ACCEPTED </h1>
-            <p>Now, here is something for you... </p>
+            <p>⬇️⬇️⬇️⬇️⬇️⬇️⬇️ </p>
 
-
-            <h1>One last thing...</h1>
-            <p>I've prepared something for you.</p>
 
             <img src="envelope.png" alt="Open the letter" class="envelope" id="envelope">
 
@@ -141,7 +138,7 @@ button.addEventListener("click", function() {
                 </p>
 
                 <p>
-                    Thank you for being my friend for the past 5 years :)
+                    Thank you for being my friend for the past 1931 days :)
                 </p>
 
                 <p>
@@ -149,7 +146,7 @@ button.addEventListener("click", function() {
                 </p>
 
                 <p>
-                    You will see more stuff in your christmas card,so i will leave this short for now 😁
+                    You will see more stuff in your christmas card,so I will leave this short for now 😁
                 </p>
 
                 <p class="signature">
